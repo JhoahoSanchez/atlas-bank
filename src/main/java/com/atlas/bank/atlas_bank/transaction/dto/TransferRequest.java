@@ -24,4 +24,6 @@ public class TransferRequest {
     @Positive(message = "El monto debe ser mayor a cero")
     private BigDecimal amount;
 
+    private String description;
+
 }
